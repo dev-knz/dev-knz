@@ -6,10 +6,6 @@
 
 #
 
-<h3 align="center">Estudante de Inteligência Artificial na Universidade Federal de Mato Grosso do Sul (FACOM)
-
-#
-
 <div align='center'>
 <h3> Redes sociais:</h3>
 
