@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./src/fastfetch.svg" alt="dev-knz fastfetch" width="100%" />
+  <img src="./src/kevin.svg" alt="dev-knz fastfetch" width="100%" />
 </div>
